@@ -1,0 +1,174 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about.html",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/blog.html",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/contact.html",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/flashing-repair.html",
+      "destination": "/flashing-repair",
+      "permanent": true
+    },
+    {
+      "source": "/locations.html",
+      "destination": "/locations",
+      "permanent": true
+    },
+    {
+      "source": "/missing-shingle-repair.html",
+      "destination": "/missing-shingle-repair",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy.html",
+      "destination": "/privacy-policy",
+      "permanent": true
+    },
+    {
+      "source": "/roof-leak-repair.html",
+      "destination": "/roof-leak-repair",
+      "permanent": true
+    },
+    {
+      "source": "/roof-patch-repair.html",
+      "destination": "/roof-patch-repair",
+      "permanent": true
+    },
+    {
+      "source": "/roofing-austin-heights-university-hills.html",
+      "destination": "/roofing-austin-heights-university-hills",
+      "permanent": true
+    },
+    {
+      "source": "/roofing-historic-downtown.html",
+      "destination": "/roofing-historic-downtown",
+      "permanent": true
+    },
+    {
+      "source": "/services.html",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/shingle-repair.html",
+      "destination": "/shingle-repair",
+      "permanent": true
+    },
+    {
+      "source": "/emergency-roof-repair.html",
+      "destination": "/emergency-roof-repair",
+      "permanent": true
+    },
+    {
+      "source": "/services/roof-leak-repair",
+      "destination": "/roof-leak-repair",
+      "permanent": true
+    },
+    {
+      "source": "/services/shingle-repair",
+      "destination": "/shingle-repair",
+      "permanent": true
+    },
+    {
+      "source": "/services/flashing-repair",
+      "destination": "/flashing-repair",
+      "permanent": true
+    },
+    {
+      "source": "/services/missing-shingle-repair",
+      "destination": "/missing-shingle-repair",
+      "permanent": true
+    },
+    {
+      "source": "/services/roof-patch-repair",
+      "destination": "/roof-patch-repair",
+      "permanent": true
+    },
+    {
+      "source": "/services/emergency-roof-repair",
+      "destination": "/emergency-roof-repair",
+      "permanent": true
+    },
+    {
+      "source": "/services/metal-roof-repair",
+      "destination": "/metal-roof-repair",
+      "permanent": true
+    },
+    {
+      "source": "/services/roof-repair",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/roofing-aledo.html",
+      "destination": "/roofing-aledo",
+      "permanent": true
+    },
+    {
+      "source": "/roofing-hudson-oaks.html",
+      "destination": "/roofing-hudson-oaks",
+      "permanent": true
+    },
+    {
+      "source": "/roofing-willow-park.html",
+      "destination": "/roofing-willow-park",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/assets/images/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/assets/fonts/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/assets/global.css",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    },
+    {
+      "source": "/assets/js/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    }
+  ]
+}
