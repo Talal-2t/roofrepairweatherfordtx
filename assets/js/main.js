@@ -29,16 +29,28 @@ function initNavbar() {
 
   // Services / Areas: on mobile, tapping the top-level item EXPANDS its submenu
   // (accordion) instead of navigating away — so submenus start collapsed.
-  menu.querySelectorAll(".nav-dd > a").forEach((link) => {
+  // Services / Areas: click or tap toggles the dropdown on every screen
+  // size and never navigates (desktop hover still opens it via CSS).
+  menu.querySelectorAll(".nav-dd > .nav-dd-btn").forEach((link) => {
+    link.setAttribute("aria-haspopup", "true");
+    link.setAttribute("aria-expanded", "false");
     link.addEventListener("click", (event) => {
-      if (!isMobile()) return;
       event.preventDefault();
       const dd = link.parentElement;
       const wasOpen = dd.classList.contains("open");
-      menu
-        .querySelectorAll(".nav-dd.open")
-        .forEach((d) => d !== dd && d.classList.remove("open"));
+      menu.querySelectorAll(".nav-dd.open").forEach((d) => {
+        d.classList.remove("open");
+        d.querySelector(":scope > .nav-dd-btn")?.setAttribute("aria-expanded", "false");
+      });
       dd.classList.toggle("open", !wasOpen);
+      link.setAttribute("aria-expanded", String(!wasOpen));
+    });
+  });
+  document.addEventListener("click", (event) => {
+    if (event.target.closest(".nav-dd")) return;
+    menu.querySelectorAll(".nav-dd.open").forEach((d) => {
+      d.classList.remove("open");
+      d.querySelector(":scope > .nav-dd-btn")?.setAttribute("aria-expanded", "false");
     });
   });
 

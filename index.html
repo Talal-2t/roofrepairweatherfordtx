@@ -313,6 +313,35 @@
 <!-- Microsoft Clarity -->
     <link rel="dns-prefetch" href="https://www.googletagmanager.com">
     <link rel="dns-prefetch" href="https://www.clarity.ms">
+<style id="ui-restructure-2026-12-21">
+.site-header{position:sticky;top:0;z-index:60;background:#fff}
+.section{padding:84px 0}
+@media(max-width:900px){.section{padding:56px 0}}
+h1,h2,h3{text-wrap:balance}
+.section-heading.centered{max-width:780px;margin:0 auto 44px;text-align:center}
+.section-heading.centered p{text-wrap:balance}
+.benefit-grid,.svc-cards,.feature-cards{gap:26px}
+.benefit-grid article,.feature-cards article{text-align:left}
+.hero-eyebrow{color:#f6a97f;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:13px;margin:0 auto 14px}
+.button-outline-light{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.75);padding:15px 28px}
+.usp-strip{background:#0a1e3c;color:#fff}
+.usp-inner{display:grid;grid-template-columns:repeat(4,1fr);gap:0;padding-block:26px}
+.usp-inner>div{padding:4px 22px;border-left:1px solid rgba(255,255,255,.16)}
+.usp-inner>div:first-child{border-left:none;padding-left:0}
+.usp-inner strong{display:block;font-size:16px}
+.usp-inner span{font-size:13.5px;color:rgba(255,255,255,.72)}
+@media(max-width:900px){.usp-inner{grid-template-columns:1fr 1fr;gap:18px}.usp-inner>div{border-left:none;padding:0}}
+#local-storm-history .shell>p{margin-top:30px}
+.section .shell>p{max-width:860px}
+.repair-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.repair-cards article{background:#fff;border:1px solid var(--line);border-radius:var(--r-card);overflow:hidden;box-shadow:var(--shadow-sm);text-align:left}
+.repair-cards img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
+.repair-card-body{padding:24px 26px}
+.repair-card-body h3{margin-bottom:10px}
+.repair-card-body p{font-size:14.5px;color:var(--muted);margin-bottom:8px}
+.photo-note{margin-top:22px;font-size:13px;color:var(--muted);text-align:center}
+@media(max-width:900px){.repair-cards{grid-template-columns:1fr}}
+</style>
 </head>
   <body id="top">
     
@@ -321,7 +350,7 @@
     <div class="utility-bar">
       <div class="shell utility-inner">
         <p><span class="status-dot"></span>Weatherford roof repair crew</p>
-        <div><span></span><span>Serving Weatherford &amp; Parker County</span></div>
+        <div><span>Serving Weatherford &amp; Parker County</span><span><a href="tel:+18778181166" style="color:#fff;font-weight:700;">Call now: (877) 818-1166</a></span></div>
       </div>
     </div>
     <nav class="main-nav shell" aria-label="Main navigation">
@@ -336,20 +365,16 @@
         <button class="nav-close" type="button" aria-label="Close menu"><span></span><span></span></button>
         <a href="/">Home</a>
         <span class="nav-dd">
-        <a href="services">Services <span class="nav-dd-caret">▾</span></a>
+        <button type="button" class="nav-dd-btn" aria-haspopup="true" aria-expanded="false">Services <span class="nav-dd-caret">▾</span></button>
         <div class="nav-dd-panel">
-          <!-- RL-AUTO:nav-services START -->
-<a href="emergency-roof-repair">Emergency Roof Repair</a><a href="roof-leak-repair">Roof Leak Repair</a><a href="shingle-repair">Shingle Repair</a><a href="flashing-repair">Flashing Repair</a><a href="missing-shingle-repair">Missing Shingle Repair</a><a href="roof-patch-repair">Roof Patch Repair</a><a href="metal-roof-repair">Metal Roof Repair</a>
-<!-- RL-AUTO:nav-services END -->
-          <a class="nav-dd-all" href="services">All services →</a>
+          <!-- RL-AUTO:nav-services START --><a href="emergency-roof-repair">Emergency Roof Repair</a><a href="roof-leak-repair">Roof Leak Repair</a><a href="shingle-repair">Shingle Repair</a><a href="flashing-repair">Flashing Repair</a><a href="missing-shingle-repair">Missing Shingle Repair</a><a href="roof-patch-repair">Roof Patch Repair</a><a href="metal-roof-repair">Metal Roof Repair</a><!-- RL-AUTO:nav-services END -->
         </div>
       </span>
         
         <span class="nav-dd">
-        <a href="locations">Areas <span class="nav-dd-caret">▾</span></a>
+        <button type="button" class="nav-dd-btn" aria-haspopup="true" aria-expanded="false">Areas <span class="nav-dd-caret">▾</span></button>
         <div class="nav-dd-panel">
-          <!-- RL-AUTO:nav-locations START --><a href="roofing-historic-downtown">Historic Downtown</a><a href="roofing-austin-heights-university-hills">Austin Heights &amp; University Hills</a><a href="roofing-springtown">Springtown</a><a href="roofing-annetta">Annetta</a><a href="roofing-peaster">Peaster</a><!-- RL-AUTO:nav-locations END -->
-          <a class="nav-dd-all" href="locations">All service areas →</a>
+          <!-- RL-AUTO:nav-locations START --><a href="roofing-historic-downtown">Historic Downtown</a><a href="roofing-austin-heights-university-hills">Austin Heights &amp; University Hills</a><a href="roofing-west-weatherford">West Weatherford</a><a href="roofing-hudson-oaks">Hudson Oaks</a><a href="roofing-willow-park">Willow Park</a><a href="roofing-aledo">Aledo</a><a href="roofing-springtown">Springtown</a><a href="roofing-annetta">Annetta</a><a href="roofing-peaster">Peaster</a><a href="roofing-azle">Azle</a><a href="roofing-reno">Reno</a><a href="roofing-brock">Brock</a><!-- RL-AUTO:nav-locations END -->
         </div>
       </span>
         <a href="blog">Blog</a>
@@ -362,17 +387,19 @@
     <main>
 <div id="hero-container">
   <section class="hero" style="min-height:auto;">
-    <div class="hero-media" aria-hidden="true"><img width="940" height="628" src="assets/images/gen/index-b00e3975.webp" alt="Two orange hard hats resting on a white metal roof" fetchpriority="high"></div>
+    <div class="hero-media" aria-hidden="true"><img width="1200" height="800" src="assets/images/hero-roofer-shingles.webp" alt="Roofer fastening asphalt shingles on a residential roof in Weatherford, TX" fetchpriority="high"></div>
     <div class="hero-shade" style="background:linear-gradient(180deg, rgba(6,15,34,.90), rgba(10,30,60,.80));"></div>
     <div class="shell hero-layout" style="display:flex;justify-content:center;align-items:center;text-align:center;min-height:auto;padding-block:clamp(42px,7vw,68px) clamp(82px,9vw,96px);">
-      <div class="hero-copy" data-sal="slide-up" data-sal-duration="650" style="max-width:860px;margin:0 auto;text-align:center;">
+      <div class="hero-copy" data-sal="slide-up" data-sal-duration="650" style="max-width:760px;margin:0 auto;text-align:center;text-wrap:balance;">
+        <p class="hero-eyebrow">Weatherford, TX &bull; ZIPs 76086, 76087 &amp; 76088</p>
         <h1 style="font-size:clamp(2.25rem,6vw,3.25rem);font-weight:800;">Roof Repair in Weatherford, TX</h1>
         <p style="max-width:760px;margin:20px auto 14px;">Texan Roofing Pros connects Weatherford and Parker County property owners with local roofers for roof leak, shingle, flashing, metal roof, and storm damage repair.</p>
         <p style="max-width:760px;margin:0 auto 14px;">Tell us what is happening — a ceiling stain, missing shingles after a storm, or a leak around a chimney or vent — and get connected with a local roofer who can explain the repair in plain words, with an easy process and the details in writing before you agree.</p>
         <p style="max-width:760px;margin:0 auto 14px;">Serving Weatherford ZIP codes 76086, 76087, and 76088, plus nearby Parker County communities.</p>
-        <p style="max-width:none;margin:0 auto 26px;font-size:14px;font-weight:700;letter-spacing:.02em;color:rgba(255,255,255,.88);">Since 2022 · Residential &amp; commercial · Repair-only focus · Ask for written estimates</p>
+        <p style="max-width:none;margin:0 auto 26px;font-size:14px;font-weight:700;letter-spacing:.02em;color:rgba(255,255,255,.88);">Since 2022 · Licensed &amp; insured local providers · Residential &amp; commercial · Ask for written estimates</p>
         <div class="hero-actions" style="justify-content:center;">
           <a class="button button-primary" href="tel:+18778181166" style="font-size:17px;padding:17px 34px;max-width:100%;white-space:normal;text-align:center;justify-content:center;">Call now: (877) 818-1166 <span>→</span></a>
+          <a class="button button-outline-light" href="services">View Our Services</a>
         </div>
       </div>
     </div>
@@ -380,41 +407,38 @@
   </section>
 </div>
 
-<div id="what-is-happening-container">
-  <section class="section section-ivory" id="what-is-happening">
-    <div class="shell">
-      <div class="section-heading centered" data-sal="slide-up" data-sal-duration="550">
-        <h2>What Is Happening With Your Roof?</h2>
-        <p>A roof leak can start with a small ceiling stain. A few missing shingles can leave an area exposed to rain. After hail or strong wind, damage may not be easy to see from the ground. Different roof problems need different repairs, so start with the issue you have noticed.</p>
+<div id="usp-container">
+  <section class="usp-strip" aria-label="Why homeowners call us">
+    <div class="shell usp-inner">
+      <div><strong>Licensed &amp; insured</strong><span>Local providers only</span></div>
+      <div><strong>Repair-only focus</strong><span>Leaks, shingles, flashing, metal</span></div>
+      <div><strong>Written estimates</strong><span>Details in writing before you agree</span></div>
+      <div><strong>Weatherford &amp; Parker County</strong><span>76086, 76087, 76088 and nearby</span></div>
+    </div>
+  </section>
+</div>
+
+<div id="residential-commercial-container">
+  <section class="section about-section" id="residential-commercial">
+    <div class="shell split-layout">
+      <div class="image-stack" data-sal="slide-right" data-sal-duration="650">
+        <img width="940" height="627" src="assets/images/gen/local-roofing-team-in-weatherford-65d1ca70.webp" alt="Brown wood shake shingles and a small dormer on a sloped residential roof" loading="lazy" fetchpriority="low">
       </div>
-      <div class="benefit-grid">
-        <article data-sal="slide-up" data-sal-delay="40">
-          <h3>Water coming through the ceiling?</h3>
-          <p>A ceiling stain, damp drywall, or dripping water can point to a roof leak. The water may enter around damaged shingles, flashing, a vent, or another roof opening. A roofing provider can trace the source and explain the repair options. See <a href="/roof-leak-repair">roof leak repair in Weatherford</a>.</p>
-        </article>
-        <article data-sal="slide-up" data-sal-delay="80">
-          <h3>Missing, cracked, or lifted shingles?</h3>
-          <p>Strong wind can loosen or remove shingles. Cracked or lifted shingles can leave the materials below exposed to rain. The damaged area and nearby shingles should be checked before the repair is planned. See <a href="/missing-shingle-repair">missing shingle repair</a> and <a href="/shingle-repair">shingle repair</a>.</p>
-        </article>
-        <article data-sal="slide-up" data-sal-delay="120">
-          <h3>Hail or wind damage?</h3>
-          <p>Hail can leave dents, cracks, and areas of lost granules on asphalt shingles. Wind can loosen shingle edges or tear shingles away. The Insurance Institute for Business &amp; Home Safety explains these types of hail damage in its <a href="https://ibhs.org/natural-weathering-and-hazard-exposure/">roofing research</a>.</p>
-        </article>
-        <article data-sal="slide-up" data-sal-delay="160">
-          <h3>A leak around a chimney or vent?</h3>
-          <p>Flashing helps direct water away from roof joints and openings. Damaged or loose flashing around a chimney, wall, or vent can allow water inside. The repair should address the damaged connection, not just the visible stain. See <a href="/flashing-repair">roof flashing repair</a>.</p>
-        </article>
-        <article data-sal="slide-up" data-sal-delay="200">
-          <h3>A metal roof is leaking?</h3>
-          <p>Metal roof leaks can involve fasteners, panel seams, edges, or flashing. Tell the provider where you see water and whether the roof has metal panels. See <a href="/metal-roof-repair">metal roof repair in Weatherford</a>.</p>
-        </article>
+      <div class="section-copy" data-sal="slide-up" data-sal-duration="650">
+        <h2>Residential and Commercial Roof Repair</h2>
+        <h3>Residential Roof Repair</h3>
+        <p>A leaking roof can affect ceilings, walls, insulation, furniture, and personal belongings. Homeowners may notice water stains, damp areas, missing shingles, or leaks around chimneys and vents.</p>
+        <p>Describe the problem, the roof type if known, and the part of the home where you noticed water. This information helps the provider understand what needs attention.</p>
+        <h3>Commercial Roof Repair</h3>
+        <p>A roof leak in a shop, office, warehouse, or other commercial building can affect stock, equipment, records, and work areas.</p>
+        <p>When requesting help, explain the building type, where the leak appears, and whether water is affecting business operations. Ask the provider to explain the repair scope and any work that may affect access to the property.</p>
       </div>
     </div>
   </section>
 </div>
 
 <div id="services-container">
-  <section class="section" id="services">
+  <section class="section section-ivory" id="services">
     <div class="shell">
       <div class="section-heading centered" data-sal="slide-up" data-sal-duration="550">
         <h2>Roof Repair Services in Weatherford, TX</h2>
@@ -475,27 +499,49 @@
   </section>
 </div>
 
-<div id="residential-commercial-container">
-  <section class="section about-section" id="residential-commercial">
-    <div class="shell split-layout">
-      <div class="image-stack" data-sal="slide-right" data-sal-duration="650">
-        <img width="940" height="627" src="assets/images/gen/local-roofing-team-in-weatherford-65d1ca70.webp" alt="Brown wood shake shingles and a small dormer on a sloped residential roof" loading="lazy" fetchpriority="low">
+<div id="common-repairs-container">
+  <section class="section" id="common-repairs">
+    <div class="shell">
+      <div class="section-heading centered" data-sal="slide-up" data-sal-duration="550">
+        <h2>Common Roof Repairs Weatherford Homeowners Call About</h2>
+        <p>Most calls start with one of these problems. A local roofer can check the area, explain what is wrong, and put the repair details in writing before you agree.</p>
       </div>
-      <div class="section-copy" data-sal="slide-up" data-sal-duration="650">
-        <h2>Residential and Commercial Roof Repair</h2>
-        <h3>Residential Roof Repair</h3>
-        <p>A leaking roof can affect ceilings, walls, insulation, furniture, and personal belongings. Homeowners may notice water stains, damp areas, missing shingles, or leaks around chimneys and vents.</p>
-        <p>Describe the problem, the roof type if known, and the part of the home where you noticed water. This information helps the provider understand what needs attention.</p>
-        <h3>Commercial Roof Repair</h3>
-        <p>A roof leak in a shop, office, warehouse, or other commercial building can affect stock, equipment, records, and work areas.</p>
-        <p>When requesting help, explain the building type, where the leak appears, and whether water is affecting business operations. Ask the provider to explain the repair scope and any work that may affect access to the property.</p>
+      <div class="repair-cards">
+        <article data-sal="slide-up" data-sal-delay="40">
+          <div class="ba-pair"><figure><img src="assets/images/before-after-shingles-before.webp" alt="Close-up of shingle roof with a large patch of missing shingles exposing dark underlayment before repair" width="800" height="600" loading="lazy"><figcaption>BEFORE</figcaption></figure><figure><img src="assets/images/before-after-shingles-after.webp" alt="Close-up of same shingle roof surface clean and intact after repair" width="800" height="600" loading="lazy"><figcaption>AFTER</figcaption></figure></div>
+          <div class="repair-card-body">
+            <p class="repair-eyebrow">WEATHERFORD, TX</p>
+            <h3>Missing or damaged shingles</h3>
+            <p><strong>Problem:</strong> Wind lifts or removes shingles, leaving the layers below open to rain.</p>
+            <p><strong>Repair:</strong> Matching shingles are fitted and sealed so water sheds off the roof again. See <a href="/missing-shingle-repair">missing shingle repair</a>.</p>
+          </div>
+        </article>
+        <article data-sal="slide-up" data-sal-delay="80">
+          <div class="ba-pair"><figure><img src="assets/images/before-after-flashing-before.webp" alt="Close-up of cracked and lifted shingles beside chimney flashing before repair" width="800" height="600" loading="lazy"><figcaption>BEFORE</figcaption></figure><figure><img src="assets/images/before-after-flashing-after.webp" alt="Close-up of shingles and chimney flashing repaired and sealed" width="800" height="600" loading="lazy"><figcaption>AFTER</figcaption></figure></div>
+          <div class="repair-card-body">
+            <p class="repair-eyebrow">WEATHERFORD, TX</p>
+            <h3>Leaks around chimneys and vents</h3>
+            <p><strong>Problem:</strong> Damaged or loose flashing lets water in at roof joints and openings.</p>
+            <p><strong>Repair:</strong> The flashing connection is repaired so water is directed away from the joint. See <a href="/flashing-repair">roof flashing repair</a>.</p>
+          </div>
+        </article>
+        <article data-sal="slide-up" data-sal-delay="120">
+          <div class="ba-pair"><figure><img src="assets/images/before-after-storm-before.webp" alt="Close-up of hail-damaged torn shingles around a roof vent before repair" width="800" height="600" loading="lazy"><figcaption>BEFORE</figcaption></figure><figure><img src="assets/images/before-after-storm-after.webp" alt="Close-up of brown shingle roof and vent intact after storm damage repair" width="800" height="600" loading="lazy"><figcaption>AFTER</figcaption></figure></div>
+          <div class="repair-card-body">
+            <p class="repair-eyebrow">WEATHERFORD, TX</p>
+            <h3>Storm damage after hail or wind</h3>
+            <p><strong>Problem:</strong> Hail dents and cracked shingles may not be easy to see from the ground.</p>
+            <p><strong>Repair:</strong> Damaged areas are checked and repaired, with dated photos kept for your records. See <a href="/emergency-roof-repair">emergency roof repair help</a>.</p>
+          </div>
+        </article>
       </div>
+      <p class="photo-note">Before/after photos are illustrative examples of common roof damage and repair, not photos of specific Texan Roofing Pros jobs.</p>
     </div>
   </section>
 </div>
 
 <div id="why-contact-container">
-  <section class="section section-ivory" id="why-contact">
+  <section class="section" id="why-contact">
     <div class="shell area-layout">
       <div class="section-copy" data-sal="slide-up" data-sal-duration="550">
         <h2>Why Do Weatherford Property Owners Contact Texan Roofing Pros?</h2>
@@ -519,7 +565,7 @@
 </div>
 
 <div id="clear-approach-container">
-  <section class="section process-section" id="process">
+  <section class="section process-section section-ivory" id="process">
     <div class="shell process-layout">
       <div class="process-copy">
         <h2>How It Works</h2>
@@ -534,6 +580,51 @@
         <img src="assets/images/gen/how-our-roof-repair-process-works-612a5db9.webp" alt="Bright blue corrugated metal roof under a partly cloudy sky" width="940" height="623" loading="lazy" fetchpriority="low">
         <div class="process-card"><small id="process-step">STEP 01</small><strong id="process-title">Call and describe the problem</strong><p id="process-description">Tell us about the leak, missing shingles, or storm damage, plus your property type and location.</p></div>
         <div class="process-meter"><span style="width:33%"></span></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div id="what-is-happening-container">
+  <section class="section" id="what-is-happening">
+    <div class="shell">
+      <div class="section-heading centered" data-sal="slide-up" data-sal-duration="550">
+        <h2>What Is Happening With Your Roof?</h2>
+        <p>A roof leak can start with a small ceiling stain. A few missing shingles can leave an area exposed to rain. After hail or strong wind, damage may not be easy to see from the ground. Different roof problems need different repairs, so start with the issue you have noticed.</p>
+      </div>
+      <div class="benefit-grid">
+        <article data-sal="slide-up" data-sal-delay="40">
+          <h3>Water coming through the ceiling?</h3>
+          <p>A ceiling stain, damp drywall, or dripping water can point to a roof leak. The water may enter around damaged shingles, flashing, a vent, or another roof opening. A roofing provider can trace the source and explain the repair options. See <a href="/roof-leak-repair">roof leak repair in Weatherford</a>.</p>
+        </article>
+        <article data-sal="slide-up" data-sal-delay="80">
+          <h3>Missing, cracked, or lifted shingles?</h3>
+          <p>Strong wind can loosen or remove shingles. Cracked or lifted shingles can leave the materials below exposed to rain. The damaged area and nearby shingles should be checked before the repair is planned. See <a href="/missing-shingle-repair">missing shingle repair</a> and <a href="/shingle-repair">shingle repair</a>.</p>
+        </article>
+        <article data-sal="slide-up" data-sal-delay="120">
+          <h3>Hail or wind damage?</h3>
+          <p>Hail can leave dents, cracks, and areas of lost granules on asphalt shingles. Wind can loosen shingle edges or tear shingles away. The Insurance Institute for Business &amp; Home Safety explains these types of hail damage in its <a href="https://ibhs.org/natural-weathering-and-hazard-exposure/">roofing research</a>.</p>
+        </article>
+        <article data-sal="slide-up" data-sal-delay="160">
+          <h3>A leak around a chimney or vent?</h3>
+          <p>Flashing helps direct water away from roof joints and openings. Damaged or loose flashing around a chimney, wall, or vent can allow water inside. The repair should address the damaged connection, not just the visible stain. See <a href="/flashing-repair">roof flashing repair</a>.</p>
+        </article>
+        <article data-sal="slide-up" data-sal-delay="200">
+          <h3>A metal roof is leaking?</h3>
+          <p>Metal roof leaks can involve fasteners, panel seams, edges, or flashing. Tell the provider where you see water and whether the roof has metal panels. See <a href="/metal-roof-repair">metal roof repair in Weatherford</a>.</p>
+        </article>
+        <article data-sal="slide-up" data-sal-delay="240">
+          <h3>An old patch is failing?</h3>
+          <p>A patch that lifts, cracks, or lets water back in usually means the area under it needs a closer look. The repair should fix the weak spot, not just cover it again. See <a href="/roof-patch-repair">roof patch repair</a>.</p>
+        </article>
+        <article data-sal="slide-up" data-sal-delay="280">
+          <h3>Water coming in right now?</h3>
+          <p>Put a bucket under the drip, move belongings away from the water, and take dated photos if it is safe. Do not climb on a wet roof. See <a href="/emergency-roof-repair">emergency roof repair help</a>.</p>
+        </article>
+        <article data-sal="slide-up" data-sal-delay="320">
+          <h3>Not sure what the problem is?</h3>
+          <p>Sometimes the only sign is a stain, a musty smell, or shingles in the yard after a storm. Describe what you noticed and ask what should be checked first. See <a href="/services">roof repair services in Weatherford</a>.</p>
+        </article>
       </div>
     </div>
   </section>
@@ -608,6 +699,45 @@
   </section>
 </div>
 
+<div id="before-agreeing-container">
+  <section class="section" id="before-agreeing">
+    <div class="shell area-layout">
+      <div class="section-copy" data-sal="slide-up" data-sal-duration="550">
+        <h2>What Should You Ask Before Agreeing to Roof Repair?</h2>
+        <p>A good repair visit should include attention to detail: a careful look at the damaged area, photos you can see, and a plain-words explanation before any work is agreed.</p>
+        <p>Honest providers explain the repair you need without pressure — no upsell to work your roof does not need. The City of Weatherford lists a <a href="https://permits.weatherfordtx.gov/AdvancedForms?formtags=Residential%2CPermit">Roof Repair or Replace Permit Application</a>. Ask the provider to confirm if a permit is needed for your repair.</p>
+      </div>
+      <div data-sal="slide-left" data-sal-duration="550">
+        <p><strong>Before work begins, ask the provider:</strong></p>
+        <ul class="check-list">
+          <li><span>✓</span><div>What damage did you find?</div></li>
+          <li><span>✓</span><div>Can you show me the affected areas in photos?</div></li>
+          <li><span>✓</span><div>What exactly does the repair include?</div></li>
+          <li><span>✓</span><div>Which materials will be used?</div></li>
+          <li><span>✓</span><div>What is not included in the quoted work?</div></li>
+          <li><span>✓</span><div>How will the work area and debris be handled?</div></li>
+          <li><span>✓</span><div>Is a permit required for this repair?</div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div id="storm-insurance-container">
+  <section class="section section-ivory" id="storm-insurance">
+    <div class="shell area-layout">
+      <div class="section-copy" data-sal="slide-up" data-sal-duration="550">
+        <h2>What Should You Know About Roof Repair and Insurance Claims?</h2>
+        <p>If hail or wind has damaged your roof, review your policy and contact your insurance company about coverage.</p>
+      </div>
+      <div data-sal="slide-left" data-sal-duration="550">
+        <p>Keep dated photos, notes about the damage, and records of conversations. Ask the insurance company about your deductible and any deadlines that apply to your policy. If an insurance adjuster meeting is scheduled, having your photos and notes ready helps the conversation stay clear.</p>
+        <p>The Texas Department of Insurance explains how to <a href="https://www.tdi.texas.gov/column/hail-damage-tips-to-file-an-insurance-claim.html">document hail damage and handle an insurance claim</a>. Coverage depends on the policy, and the insurance company makes the claim decision. No roofing provider can guarantee that a claim will be approved.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
 <div id="seasonal-roof-care-container">
   <section class="section" id="seasonal-roof-care">
     <div class="shell">
@@ -671,7 +801,8 @@
         <h2>Roof Repair Around Weatherford and Nearby Communities</h2>
         <p>Weatherford has recognizable places such as Parker County Courthouse Square, Historic Downtown, Chandor Gardens, and Weatherford College on College Park Drive.</p>
         <p>Properties near these landmarks, along US 180, around College Park Drive, and in surrounding communities can have different roof types and repair needs. Wherever the property is located in the Weatherford area, tell us what is happening and where it is. We also have location pages for nearby areas including:</p>
-        <div class="area-columns"><ul><li><a href="/roofing-springtown">Springtown</a></li><li><a href="/roofing-peaster">Peaster</a></li><li><a href="/roofing-annetta">Annetta</a></li><li><a href="/roofing-azle">Azle</a></li></ul><ul><li><a href="/roofing-reno">Reno</a></li><li><a href="/roofing-brock">Brock</a></li><li><a href="/roofing-west-weatherford">West Weatherford</a></li><li><a href="/locations">All service areas</a></li></ul></div>
+        <div class="area-pills"><a href="/roofing-historic-downtown">Historic Downtown</a><a href="/roofing-austin-heights-university-hills">Austin Heights</a><a href="/roofing-west-weatherford">West Weatherford</a><a href="/roofing-hudson-oaks">Hudson Oaks</a><a href="/roofing-willow-park">Willow Park</a><a href="/roofing-aledo">Aledo</a><a href="/roofing-springtown">Springtown</a><a href="/roofing-annetta">Annetta</a><a href="/roofing-peaster">Peaster</a><a href="/roofing-azle">Azle</a><a href="/roofing-reno">Reno</a><a href="/roofing-brock">Brock</a></div>
+        <p>Some repairs are covered in more detail for nearby towns — for example <a href="/roof-leak-repair-springtown">tracing a roof leak in Springtown</a>, <a href="/flashing-repair-peaster">chimney and vent flashing work in Peaster</a>, <a href="/metal-roof-repair-annetta">metal roof seams and fasteners in Annetta</a>, and <a href="/emergency-roof-repair-annetta">what to do first when water comes in around Annetta</a>.</p>
         <p>Provider availability can vary by location. Call and share the property address to ask whether a local provider is available for your area.</p>
         <p>For local context, see the City of Weatherford's <a href="https://weatherfordtx.gov/721/Brief-History">history of the city</a>, <a href="https://weatherfordtx.gov/3735/Weatherfords-Local-Historic-Landmarks">local historic landmarks</a>, and <a href="https://weatherfordtx.gov/170/Chandor-Gardens">Chandor Gardens information</a>.</p>
       </div>
@@ -682,47 +813,8 @@
   </section>
 </div>
 
-<div id="before-agreeing-container">
-  <section class="section" id="before-agreeing">
-    <div class="shell area-layout">
-      <div class="section-copy" data-sal="slide-up" data-sal-duration="550">
-        <h2>What Should You Ask Before Agreeing to Roof Repair?</h2>
-        <p>A good repair visit should include attention to detail: a careful look at the damaged area, photos you can see, and a plain-words explanation before any work is agreed.</p>
-        <p>Honest providers explain the repair you need without pressure — no upsell to work your roof does not need. The City of Weatherford lists a <a href="https://permits.weatherfordtx.gov/AdvancedForms?formtags=Residential%2CPermit">Roof Repair or Replace Permit Application</a>. Ask the provider to confirm if a permit is needed for your repair.</p>
-      </div>
-      <div data-sal="slide-left" data-sal-duration="550">
-        <p><strong>Before work begins, ask the provider:</strong></p>
-        <ul class="check-list">
-          <li><span>✓</span><div>What damage did you find?</div></li>
-          <li><span>✓</span><div>Can you show me the affected areas in photos?</div></li>
-          <li><span>✓</span><div>What exactly does the repair include?</div></li>
-          <li><span>✓</span><div>Which materials will be used?</div></li>
-          <li><span>✓</span><div>What is not included in the quoted work?</div></li>
-          <li><span>✓</span><div>How will the work area and debris be handled?</div></li>
-          <li><span>✓</span><div>Is a permit required for this repair?</div></li>
-        </ul>
-      </div>
-    </div>
-  </section>
-</div>
-
-<div id="storm-insurance-container">
-  <section class="section section-ivory" id="storm-insurance">
-    <div class="shell area-layout">
-      <div class="section-copy" data-sal="slide-up" data-sal-duration="550">
-        <h2>What Should You Know About Roof Repair and Insurance Claims?</h2>
-        <p>If hail or wind has damaged your roof, review your policy and contact your insurance company about coverage.</p>
-      </div>
-      <div data-sal="slide-left" data-sal-duration="550">
-        <p>Keep dated photos, notes about the damage, and records of conversations. Ask the insurance company about your deductible and any deadlines that apply to your policy. If an insurance adjuster meeting is scheduled, having your photos and notes ready helps the conversation stay clear.</p>
-        <p>The Texas Department of Insurance explains how to <a href="https://www.tdi.texas.gov/column/hail-damage-tips-to-file-an-insurance-claim.html">document hail damage and handle an insurance claim</a>. Coverage depends on the policy, and the insurance company makes the claim decision. No roofing provider can guarantee that a claim will be approved.</p>
-      </div>
-    </div>
-  </section>
-</div>
-
 <div id="faq-container">
-  <section class="section faq-section">
+  <section class="section faq-section section-ivory">
     <div class="shell faq-layout">
       <div class="faq-intro"><h2>Frequently Asked Questions About Roof Repair in Weatherford</h2><p>Straight answers about roof repair in Weatherford, TX, for homes and businesses. If your question is not here, call and describe what you are seeing.</p><a class="text-link" href="tel:+18778181166">Call now: (877) 818-1166 →</a></div>
       <div class="accordion">
