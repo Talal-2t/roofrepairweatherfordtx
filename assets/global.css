@@ -39,3 +39,26 @@
 .nav-dd-btn{background:none;border:0;cursor:pointer;font:inherit;font-size:14.5px;font-weight:600;color:var(--ink-soft);display:inline-flex;align-items:center;gap:5px;padding:0}
 .nav-dd-btn:hover{color:var(--accent-dark)}
 @media (max-width:900px){.nav-dd-btn{width:100%;justify-content:space-between;padding:12px 4px;border-bottom:1px solid var(--line);font-size:15.5px}}
+
+/* 2026-12-22: full-bleed hero, sticky header, utility bar (reference structure, own colours) */
+.hero,.location-hero{max-width:none;margin:0;border-radius:0;padding:0;box-shadow:none}
+.hero-wave{display:none}
+.hero-shade{background:linear-gradient(96deg,rgba(6,15,34,.92) 0%,rgba(10,30,60,.86) 42%,rgba(10,30,60,.55) 68%,rgba(10,30,60,.28) 100%)}
+.site-header{position:sticky;top:0;z-index:60;background:#fff;box-shadow:0 2px 14px rgba(10,30,60,.10)}
+.utility-bar{background:#0a1e3c;color:#fff;font-size:13.5px}
+.utility-inner{display:flex;align-items:center;justify-content:space-between;padding-block:8px}
+.utility-phone{display:flex;align-items:center;gap:8px;margin:0;font-weight:600}
+.utility-phone a{color:#fff}
+.utility-social{display:flex;align-items:center;gap:18px}
+.utility-social a{color:#fff;display:inline-flex;opacity:.92}
+.utility-social a:hover{opacity:1}
+.hero-layout-left{display:flex;align-items:center;min-height:auto;padding-block:clamp(56px,8vw,88px)}
+.hero-copy-left{max-width:680px;text-align:left}
+.hero-copy-left .hero-eyebrow{color:#f6a97f;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:13px;margin:0 0 16px}
+.hero-copy-left h1{color:#fff;font-size:clamp(2.4rem,5.4vw,3.5rem);font-weight:800;line-height:1.08;margin:0 0 20px}
+.hero-h1-accent{color:#f6a97f}
+.hero-copy-left .hero-lead{color:rgba(255,255,255,.88);font-size:17px;line-height:1.65;max-width:640px;margin:0 0 18px}
+.hero-copy-left .hero-trust{color:rgba(255,255,255,.85);font-size:13.5px;font-weight:700;margin:0 0 28px}
+.hero-copy-left .hero-actions{justify-content:flex-start;gap:16px}
+.hero-btn{border-radius:8px;padding:16px 30px;font-size:16px}
+@media(max-width:900px){.utility-inner{display:flex;padding-block:7px}.hero-layout-left{padding-block:48px}.hero-copy-left .hero-lead{font-size:16px}}
