@@ -62,3 +62,14 @@
 .hero-copy-left .hero-actions{justify-content:flex-start;gap:16px}
 .hero-btn{border-radius:8px;padding:16px 30px;font-size:16px}
 @media(max-width:900px){.utility-inner{display:flex;padding-block:7px}.hero-layout-left{padding-block:48px}.hero-copy-left .hero-lead{font-size:16px}}
+
+/* sticky-header fix 2026-12-22: header sits inside #navbar-container, so the wrapper must stick; utility bar scrolls off, main header stays */
+#navbar-container{position:sticky;top:-38px;z-index:60}
+.site-header{position:relative;top:auto}
+@media (max-width:900px){#navbar-container{top:-36px}}
+
+/* 2026-12-22 Talal list: centre the bottom 3 service cards (7 cards = 4 + centred 3) */
+#services .svc-cards{display:flex;flex-wrap:wrap;justify-content:center}
+#services .svc-card{flex:0 1 calc((100% - 66px)/4)}
+@media(max-width:1024px){#services .svc-card{flex-basis:calc((100% - 22px)/2)}}
+@media(max-width:560px){#services .svc-card{flex-basis:100%}}
