@@ -73,3 +73,5 @@
 #services .svc-card{flex:0 1 calc((100% - 66px)/4)}
 @media(max-width:1024px){#services .svc-card{flex-basis:calc((100% - 22px)/2)}}
 @media(max-width:560px){#services .svc-card{flex-basis:100%}}
+
+address{font-style:normal;display:inline}
