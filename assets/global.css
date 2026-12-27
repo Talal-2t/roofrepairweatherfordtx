@@ -75,3 +75,9 @@
 @media(max-width:560px){#services .svc-card{flex-basis:100%}}
 
 address{font-style:normal;display:inline}
+
+/* internal linking contextual blocks 2026-12-27 */
+.context-links{padding:56px 0}
+.context-links h2{color:var(--teal-900);font-size:clamp(1.6rem,3vw,2.1rem);margin-bottom:16px}
+.context-links p{color:var(--ink-soft);max-width:860px;margin-bottom:14px;line-height:1.7}
+.context-links a{color:var(--accent-dark);font-weight:700;text-decoration:underline;text-underline-offset:3px}
