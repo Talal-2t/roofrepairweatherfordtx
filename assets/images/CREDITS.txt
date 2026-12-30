@@ -25,3 +25,4 @@ the source page where required by the provider's license.
 - https://images.pexels.com/photos/8675072/pexels-photo-8675072.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
 - https://images.pexels.com/photos/8853521/pexels-photo-8853521.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
 - https://images.pexels.com/photos/9431615/pexels-photo-9431615.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
+- https://images.pexels.com/photos/37677476/pexels-photo-37677476.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
